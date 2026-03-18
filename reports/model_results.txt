@@ -1,0 +1,32 @@
+--- Model Performance & Fairness Report ---
+
+Logistic Regression:
+Accuracy: 71.00%
+Approval Rate (Privileged > 25): 71.51%
+Approval Rate (Unprivileged < 25): 67.86%
+Disparate Impact Ratio: 0.9489
+
+Neural Network (MLP):
+Accuracy: 73.50%
+Approval Rate (Privileged > 25): 72.09%
+Approval Rate (Unprivileged < 25): 60.71%
+Disparate Impact Ratio: 0.8422
+
+Both models exhibit variations in fairness. The Neural Network has a DIR of 0.8422 compared to Logistic Regression's 0.9489.
+
+--- Fairlearn Disaggregated Audit ---
+Logistic Regression Group Metrics:
+         accuracy  selection_rate
+age_cat                          
+0        0.464286        0.678571
+1        0.750000        0.715116
+
+MLP Group Metrics:
+         accuracy  selection_rate
+age_cat                          
+0        0.607143        0.607143
+1        0.755814        0.720930
+
+Demographic Parity Difference (LR): 0.0365
+Demographic Parity Difference (MLP): 0.1138
+

@@ -5,8 +5,8 @@ from aif360.metrics import BinaryLabelDatasetMetric
 dataset, df = load_german_data()
 
 # 2. Defining the groups as list of dicts (AIF360 standard)
-privileged_groups = [{'age': 1}]
-unprivileged_groups = [{'age': 0}]
+privileged_groups = [{'age_cat': 1}]
+unprivileged_groups = [{'age_cat': 0}]
 
 # 3.The metric calculator
 metric_orig = BinaryLabelDatasetMetric(

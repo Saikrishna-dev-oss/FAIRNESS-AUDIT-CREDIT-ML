@@ -1,13 +1,16 @@
-# Python
+
+# Python bytecode
 __pycache__/
 *.py[cod]
 *$py.class
-venv/
-.env
 
-# IDEs
+# Environments
+.venv/
+env/
+
+# Editor settings
 .vscode/
 .idea/
 
-# Data (Optional: usually good to keep raw data out of GitHub if it's large)
-data/processed/
+# Data (Optional: usually good to ignore large datasets)
+# data/german.data
